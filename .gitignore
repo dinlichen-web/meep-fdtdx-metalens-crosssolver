@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Conda
+.conda/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large simulation outputs
+*.npz
+*.npy
+*.h5
+*.hdf5
+
+# Generated validation folders
+validation_*/
+verification_*/
+comparison_*/
+convergence_*/
+
+# Generated figures
+*.png
+*.jpg
+*.jpeg
+
+# Logs
+*.log
